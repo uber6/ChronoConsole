@@ -1,0 +1,8 @@
+[package]
+name = "chrono-ssh"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono-core = { workspace = true }
+serde = { workspace = true }

@@ -1,0 +1,57 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/chrono-console",
+    "crates/chrono-core",
+    "crates/chrono-pty",
+    "crates/chrono-vt",
+    "crates/chrono-render",
+    "crates/chrono-shell-integration",
+    "crates/chrono-storage",
+    "crates/chrono-session",
+    "crates/chrono-config",
+    "crates/chrono-ui",
+    "crates/chrono-ssh",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["ChronoConsole Contributors"]
+
+[workspace.dependencies]
+chrono-core = { path = "crates/chrono-core" }
+chrono-pty = { path = "crates/chrono-pty" }
+chrono-vt = { path = "crates/chrono-vt" }
+chrono-render = { path = "crates/chrono-render" }
+chrono-shell-integration = { path = "crates/chrono-shell-integration" }
+chrono-storage = { path = "crates/chrono-storage" }
+chrono-session = { path = "crates/chrono-session" }
+chrono-config = { path = "crates/chrono-config" }
+chrono-ui = { path = "crates/chrono-ui" }
+chrono-ssh = { path = "crates/chrono-ssh" }
+
+portable-pty = "0.9"
+alacritty_terminal = "0.24"
+wgpu = "24"
+winit = "0.30"
+floem = "0.2"
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "macros", "time"] }
+crossbeam-channel = "0.5"
+rusqlite = { version = "0.33", features = ["bundled"] }
+zstd = "0.13"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
+fontdue = "0.9"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2"
+uuid = { version = "1", features = ["v4", "serde"] }
+dirs = "6"
+parking_lot = "0.12"
+bitflags = "2"
+vte = "0.13"
+strip-ansi-escapes = "0.2"

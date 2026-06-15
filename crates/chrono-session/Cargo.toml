@@ -1,0 +1,15 @@
+[package]
+name = "chrono-session"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono-core = { workspace = true }
+chrono-pty = { workspace = true }
+chrono-vt = { workspace = true }
+chrono-shell-integration = { workspace = true }
+chrono-storage = { workspace = true }
+chrono-config = { workspace = true }
+crossbeam-channel = { workspace = true }
+parking_lot = { workspace = true }
+tracing = { workspace = true }

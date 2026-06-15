@@ -1,0 +1,17 @@
+[package]
+name = "chrono-console"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "chrono-console"
+path = "src/main.rs"
+
+[dependencies]
+chrono-config = { workspace = true }
+chrono-ui = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+[dependencies.arboard]
+version = "3"

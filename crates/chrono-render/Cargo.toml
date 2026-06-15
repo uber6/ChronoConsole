@@ -1,0 +1,8 @@
+[package]
+name = "chrono-render"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono-vt = { workspace = true }
+fontdue = { workspace = true }

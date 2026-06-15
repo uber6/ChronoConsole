@@ -1,0 +1,18 @@
+[package]
+name = "chrono-ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono-core = { workspace = true }
+chrono-session = { workspace = true }
+chrono-config = { workspace = true }
+chrono-render = { workspace = true }
+chrono-vt = { workspace = true }
+floem = { workspace = true }
+chrono-storage = { workspace = true }
+parking_lot = { workspace = true }
+dirs = { workspace = true }
+tracing = { workspace = true }
+im = "15"
+arboard = "3"

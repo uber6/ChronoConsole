@@ -1,0 +1,11 @@
+[package]
+name = "chrono-shell-integration"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+chrono-core = { workspace = true }
+chrono = { workspace = true }
+dirs = { workspace = true }
+
+[dev-dependencies]
